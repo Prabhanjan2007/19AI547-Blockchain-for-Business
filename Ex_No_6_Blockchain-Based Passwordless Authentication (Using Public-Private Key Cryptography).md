@@ -113,4 +113,13 @@ Uses Ethereum's built-in cryptographic functions.
 
 Inspired by Web3 login solutions like MetaMask authentication.
 
+# OUTPUT
+
+<img width="1920" height="1020" alt="Screenshot 2026-12-03 230320" src="https://github.com/user-attachments/assets/7a3cf3b1-a379-41ee-bfdb-1add65028eda" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-03 230355" src="https://github.com/user-attachments/assets/722c9c43-0ccd-40fe-94a7-873194f7748c" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-03 230505" src="https://github.com/user-attachments/assets/6ec3d34e-30be-4429-84d1-025cf1d7974c" />
+
+
 # RESULT: 
+
+Successfully implemented a secure passwordless authentication system using public-private key cryptography on Ethereum. This prevents phishing and password leaks.
